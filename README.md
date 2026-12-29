@@ -2,7 +2,7 @@
 
 <img src="./assets/jarvis-banner.svg" width="100%" alt="Solomon Das — cinematic Jarvis banner with suit character and mountains" />
 
-### 🔴 J.A.R.V.I.S. MODE · LEAD. AUTOMATE. DELIVER. 🔴
+# 🙏 Namaste, I'm Solomon Das — J.A.R.V.I.S. MODE
 
 <a href="https://solomondas.pages.dev"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=900&color=FF2E2E&center=true&vCenter=true&width=820&lines=Service+Support+Manager+%40+Gallagher;AI+Agents+%7C+Healthcare+Operations+%7C+Analytics;98%25+SLA+%7C+TAT+-20%25+%7C+Efficiency+%2B30%25;Lean+Six+Sigma+Black+Belt+%7C+MBA+%7C+95%2B+Certifications" alt="Jarvis animated typing" /></a>
 
@@ -61,7 +61,7 @@ I lead client-facing U.S. healthcare service operations at **Gallagher**, buildi
 
 ---
 
-## 🛠️ Tech Stack
+## 🧰 Languages & Tools<div align="center"><img src="https://skillicons.dev/icons?i=python,postgres,git,github,vscode,html,css,js&theme=dark" alt="Languages and tools" /></div>## 🛠️ Tech Stack
 
 <div align="center">
 
