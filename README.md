@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/city-banner.svg?v=4" width="100%" alt="Solomon Das — black and white city banner" />
+<img src="./assets/city-banner.svg?v=5" width="100%" alt="Solomon Das — black and white city banner" />
 
 # I am Solomon Das
 
