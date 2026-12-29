@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/jarvis-banner.svg" width="100%" alt="Solomon Das — cinematic Jarvis banner with suit character and mountains" />
+<img src="./assets/city-banner.svg" width="100%" alt="Solomon Das — black and white city banner" />
 
-# ⚡ Jarvis Mode: I am Solomon Das
+# I am Solomon Das
 
-<a href="https://solomondas.pages.dev"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=900&color=FF2E2E&center=true&vCenter=true&width=820&lines=Service+Support+Manager+%40+Gallagher;AI+Agents+%7C+Healthcare+Operations+%7C+Analytics;98%25+SLA+%7C+TAT+-20%25+%7C+Efficiency+%2B30%25;Lean+Six+Sigma+Black+Belt+%7C+MBA+%7C+95%2B+Certifications" alt="Jarvis animated typing" /></a>
+<a href="https://solomondas.pages.dev"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=900&color=FFFFFF&center=true&vCenter=true&width=820&lines=Service+Support+Manager+%40+Gallagher;AI+Agents+%7C+Healthcare+Operations+%7C+Analytics;98%25+SLA+%7C+TAT+-20%25+%7C+Efficiency+%2B30%25;Lean+Six+Sigma+Black+Belt+%7C+MBA+%7C+95%2B+Certifications" alt="Animated typing introduction" /></a>
 
 [![Website](https://img.shields.io/badge/Website-solomondas.pages.dev-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://solomondas.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/solomon-das-4062a9385)
@@ -29,7 +29,7 @@ class SolomonDas:
     impact      = {"SLA": "98%", "TAT": "-20%", "efficiency": "+30%",
                    "errors": "-25%", "decisions": "+40% faster"}
 
-    def jarvis_mode(self):
+    def mission(self):
         return "Lead. Automate. Deliver."
 ```
 
