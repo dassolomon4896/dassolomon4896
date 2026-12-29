@@ -1,36 +1,39 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,28&height=220&section=header&text=Solomon%20Das&fontSize=64&fontColor=ffffff&animation=fadeIn" width="100%" alt="Solomon Das banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=0,2,5&height=260&section=header&text=SOLOMON%20DAS&fontSize=72&fontColor=ffffff&animation=twinkling" width="100%" alt="Solomon Das Jarvis banner" />
 
-<a href="https://solomondas.pages.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2EC4B6&center=true&vCenter=true&width=760&lines=AI+agents+%26+automation+for+healthcare+operations;Turning+service+data+into+decisions;Lean+Six+Sigma+Black+Belt+%7C+MBA;98%25+SLA+compliance+%7C+20%25+faster+turnaround" alt="Animated typing introduction" /></a>
+### 🔴 J.A.R.V.I.S. MODE · LEAD. AUTOMATE. DELIVER. 🔴
 
-[![Website](https://img.shields.io/badge/Website-solomondas.pages.dev-2C5364?style=for-the-badge&logo=googlechrome&logoColor=white)](https://solomondas.pages.dev)
+<a href="https://solomondas.pages.dev"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=900&color=FF2E2E&center=true&vCenter=true&width=820&lines=Service+Support+Manager+%40+Gallagher;AI+Agents+%7C+Healthcare+Operations+%7C+Analytics;98%25+SLA+%7C+TAT+-20%25+%7C+Efficiency+%2B30%25;Lean+Six+Sigma+Black+Belt+%7C+MBA+%7C+95%2B+Certifications" alt="Jarvis animated typing" /></a>
+
+[![Website](https://img.shields.io/badge/Website-solomondas.pages.dev-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://solomondas.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/solomon-das-4062a9385)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/solomon_4_8)
-[![Location](https://img.shields.io/badge/Bengaluru-India-FF9933?style=for-the-badge&logo=googlemaps&logoColor=white)](https://solomondas.pages.dev)
+[![Email](https://img.shields.io/badge/Email-dassolomon%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dassolomon@gmail.com)
+[![Bengaluru](https://img.shields.io/badge/Bengaluru-India-FF9933?style=for-the-badge&logo=googlemaps&logoColor=white)](https://solomondas.pages.dev)
 
 </div>
 
 ---
 
-## 👋 About Me
+## 🧠 About Me
 
 ```python
 class SolomonDas:
     role        = "Service Support Manager @ Gallagher"
     location    = "Bengaluru, India"
-    focus       = ["AI agents & automation", "U.S. healthcare operations",
-                   "Service analytics", "Process excellence"]
-    education   = "MBA — Finance & Marketing"
-    credentials = ["Lean Six Sigma Black Belt", "95+ certifications"]
-    impact      = {"SLA compliance": "98%", "turnaround time": "-20%",
-                   "operational efficiency": "+30%", "errors": "-25%"}
+    systems     = ["AI agents", "Healthcare operations", "SLA/KPI dashboards",
+                   "Revenue cycle", "Lean Six Sigma"]
+    credentials = ["MBA — Finance & Marketing", "Lean Six Sigma Black Belt",
+                   "95+ certifications"]
+    impact      = {"SLA": "98%", "TAT": "-20%", "efficiency": "+30%",
+                   "errors": "-25%", "decisions": "+40% faster"}
 
-    def mission(self):
-        return "Make complex service operations simpler, smarter, and measurable."
+    def jarvis_mode(self):
+        return "Lead. Automate. Deliver."
 ```
 
-I lead service operations for U.S. healthcare clients at **Gallagher**, combining **AI automation, analytics, and process excellence** to improve quality, speed, and customer experience. My career spans Gallagher, Accenture, Greenway Health, and Wipro / Change Healthcare — across healthcare operations, revenue-cycle and service delivery, and data-driven transformation.
+I lead client-facing U.S. healthcare service operations at **Gallagher**, building **AI agents, automation, and live KPI dashboards** that cut effort and errors while holding service quality. Career across Gallagher, Accenture, Greenway Health, and Wipro / Change Healthcare.
 
 ---
 
@@ -38,44 +41,33 @@ I lead service operations for U.S. healthcare clients at **Gallagher**, combinin
 
 <div align="center">
 
-| 🎯 98% | ⏱️ −20% | 📈 +30% | ✅ −25% | 🧠 +40% | 🎓 95+ |
+| 🎯 **98%** | ⏱️ **−20%** | 📈 **+30%** | ✅ **−25%** | 🧠 **+40%** | 🎓 **95+** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| SLA compliance | Turnaround time | Operational efficiency | Error reduction | Faster decisions | Certifications |
+| SLA compliance | Turnaround time | Efficiency | Errors | Faster decisions | Certifications |
+
+![SLA](https://img.shields.io/badge/SLA-98%25-brightgreen?style=for-the-badge) ![TAT](https://img.shields.io/badge/TAT--20%25-blue?style=for-the-badge) ![Efficiency](https://img.shields.io/badge/Efficiency-%2B30%25-orange?style=for-the-badge) ![Errors](https://img.shields.io/badge/Errors--25%25-red?style=for-the-badge)
 
 </div>
 
-- 🤖 **AI & automation:** Building AI-agent and workflow-automation solutions that remove repetitive service work.
-- 📊 **Analytics:** Dashboards and reporting that turn operational data into decisions for leadership and clients.
-- 🏥 **Healthcare operations:** U.S. healthcare service delivery with a focus on compliance, quality, and turnaround.
-- 🔁 **Process excellence:** Lean Six Sigma methods applied to SLA performance, root-cause analysis, and continuous improvement.
+---
+
+## 🛰️ Featured Systems & Repositories
+
+| 🤖 AI & Agents | 🏥 Healthcare Ops | 📊 Data & Dashboards | 🎬 Creator Systems |
+|---|---|---|---|
+| [AI Healthcare Operations Playbook](https://github.com/dassolomon4896/ai-healthcare-operations-playbook) | [Claims Denial Analytics](https://github.com/dassolomon4896/claims-denial-analytics-toolkit) | [SLA & KPI Dashboard](https://github.com/dassolomon4896/healthcare-sla-kpi-dashboard) | [YouTube Creator Agent Skills](https://github.com/dassolomon4896/youtube-creator-agent-skills) |
+| [AI Agent Prompt Library](https://github.com/dassolomon4896/ai-agent-prompt-library-operations) | [Prior Auth Automation](https://github.com/dassolomon4896/prior-auth-workflow-automation) | [Data Science Capstone](https://github.com/dassolomon4896/Data-Science-Capstone-) | [LinkedIn ATLAS Career Agent](https://github.com/dassolomon4896/linkedin-atlas-career-agent) |
+| [Sage Content Agent](https://github.com/dassolomon4896/sage-content-agent-system) | [EDI 837/835 Validator](https://github.com/dassolomon4896/edi-837-835-validator) | [Portfolio Website](https://solomondas.pages.dev) | [Instagram](https://www.instagram.com/solomon_4_8) |
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=for-the-badge&logo=servicenow&logoColor=white)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![AI Automation](https://img.shields.io/badge/AI_Automation-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white) ![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=for-the-badge&logo=servicenow&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![AI Agents](https://img.shields.io/badge/AI_Agents-FF2E2E?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
-
-**Core strengths:** Service operations leadership · AI agents & workflow automation · Healthcare operations · SLA & KPI management · Power BI / SQL / Python analytics · Lean Six Sigma · Stakeholder & client management
-
----
-
-## 📌 Featured Work
-
-- 🔬 **[Data Science Capstone](https://github.com/dassolomon4896/Data-Science-Capstone-)** — Predicting SpaceX Falcon 9 first-stage landing success with data science and machine learning.
-- 🌐 **[Portfolio Website](https://solomondas.pages.dev)** — My career, impact metrics, certifications, and experience in one place.
 
 ---
 
@@ -83,12 +75,9 @@ I lead service operations for U.S. healthcare clients at **Gallagher**, combinin
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dassolomon4896&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dassolomon4896&theme=redical&hide_border=true" alt="Contribution activity graph" />
 
-
-<img src="https://streak-stats.demolab.com/?user=dassolomon4896&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
-
-
+<img src="https://streak-stats.demolab.com/?user=dassolomon4896&theme=dark&hide_border=true" alt="GitHub streak" />
 
 </div>
 
@@ -98,12 +87,10 @@ I lead service operations for U.S. healthcare clients at **Gallagher**, combinin
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-2C5364?style=for-the-badge)](https://solomondas.pages.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Solomon_Das-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/solomon-das-4062a9385)
-[![Instagram](https://img.shields.io/badge/Instagram-@solomon__4__8-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/solomon_4_8)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-111111?style=for-the-badge)](https://solomondas.pages.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Solomon_Das-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/solomon-das-4062a9385) [![Instagram](https://img.shields.io/badge/Instagram-@solomon__4__8-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/solomon_4_8) [![Email](https://img.shields.io/badge/Email-Write_to_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dassolomon@gmail.com)
 
-**Open to conversations on AI automation, healthcare operations, analytics, and process excellence.**
+**Open to conversations on AI automation, healthcare operations, analytics & process excellence.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,28&height=110&section=footer" width="100%" alt="Footer wave" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=5,2,0&height=140&section=footer" width="100%" alt="Jarvis footer" />
 
 </div>
