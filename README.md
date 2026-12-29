@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=0,2,5&height=260&section=header&text=SOLOMON%20DAS&fontSize=72&fontColor=ffffff&animation=twinkling" width="100%" alt="Solomon Das Jarvis banner" />
+<img src="./assets/jarvis-banner.svg" width="100%" alt="Solomon Das — cinematic Jarvis banner with suit character and mountains" />
 
 ### 🔴 J.A.R.V.I.S. MODE · LEAD. AUTOMATE. DELIVER. 🔴
 
