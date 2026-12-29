@@ -1,40 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
 <defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05060f"/><stop offset=".55" stop-color="#160a18"/><stop offset="1" stop-color="#3d0710"/></linearGradient>
-<linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3550"/><stop offset="1" stop-color="#070912"/></linearGradient>
-<radialGradient id="glow"><stop offset="0" stop-color="#ff3b30" stop-opacity=".9"/><stop offset="1" stop-color="#ff3b30" stop-opacity="0"/></radialGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#03040a"/><stop offset=".6" stop-color="#0d0a14"/><stop offset="1" stop-color="#26060d"/></linearGradient>
+<linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232d45"/><stop offset="1" stop-color="#05070f"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ff2e2e" stop-opacity=".55"/><stop offset="1" stop-color="#ff2e2e" stop-opacity="0"/></radialGradient>
+<linearGradient id="suit" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#050508"/><stop offset=".5" stop-color="#1b1e28"/><stop offset="1" stop-color="#050508"/></linearGradient>
 </defs>
 <rect width="1200" height="420" fill="url(#sky)"/>
-<g fill="#ffffff">
-<circle cx="90" cy="60" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="240" cy="110" r="1.6"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="430" cy="50" r="2"><animate attributeName="opacity" values=".3;1;.3" dur="2.6s" repeatCount="indefinite"/></circle>
-<circle cx="780" cy="70" r="1.8"><animate attributeName="opacity" values="1;.3;1" dur="3.4s" repeatCount="indefinite"/></circle>
-<circle cx="1010" cy="55" r="2.2"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
-<circle cx="1120" cy="130" r="1.5"><animate attributeName="opacity" values="1;.2;1" dur="4.2s" repeatCount="indefinite"/></circle>
-</g>
-<circle cx="600" cy="185" r="150" fill="url(#glow)"><animate attributeName="r" values="130;165;130" dur="4s" repeatCount="indefinite"/></circle>
-<g fill="none" stroke="#ff2e2e" stroke-width="1.5" opacity=".65">
-<circle cx="600" cy="190" r="118" stroke-dasharray="10 14"><animateTransform attributeName="transform" type="rotate" from="0 600 190" to="360 600 190" dur="28s" repeatCount="indefinite"/></circle>
-<circle cx="600" cy="190" r="92" stroke-dasharray="4 10"><animateTransform attributeName="transform" type="rotate" from="360 600 190" to="0 600 190" dur="18s" repeatCount="indefinite"/></circle>
-</g>
-<polygon points="0,420 180,190 330,330 470,150 620,420" fill="url(#mtn)" opacity=".92"/>
-<polygon points="520,420 720,165 860,320 1010,180 1200,420" fill="url(#mtn)"/>
-<polygon points="0,420 260,285 520,420" fill="#05070f"/>
-<polygon points="680,420 940,280 1200,420" fill="#05070f"/>
-<g stroke="#ff2e2e" stroke-width="1" opacity=".5"><polyline points="40,360 220,360 260,330 430,330" fill="none"/><polyline points="770,330 950,330 990,360 1160,360" fill="none"/></g>
-<!-- Solomon suit character, full body center -->
+<g fill="#dfe8ff"><circle cx="80" cy="48" r="1.4"><animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/></circle><circle cx="300" cy="82" r="1.2"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle><circle cx="880" cy="44" r="1.4"><animate attributeName="opacity" values=".3;1;.3" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="1090" cy="92" r="1.2"><animate attributeName="opacity" values="1;.3;1" dur="3.6s" repeatCount="indefinite"/></circle></g>
+<circle cx="520" cy="205" r="165" fill="url(#glow)"><animate attributeName="r" values="145;175;145" dur="5s" repeatCount="indefinite"/></circle>
+<g fill="none" stroke="#ff2e2e" opacity=".8"><circle cx="520" cy="205" r="128" stroke-width="1.2" stroke-dasharray="2 9"><animateTransform attributeName="transform" type="rotate" from="0 520 205" to="360 520 205" dur="36s" repeatCount="indefinite"/></circle><circle cx="520" cy="205" r="104" stroke-width="1" stroke-dasharray="26 16"><animateTransform attributeName="transform" type="rotate" from="360 520 205" to="0 520 205" dur="24s" repeatCount="indefinite"/></circle><circle cx="520" cy="205" r="80" stroke-width=".8" opacity=".55"/></g>
+<polygon points="0,420 150,215 300,340 430,185 560,420" fill="url(#mtn)" opacity=".9"/>
+<polygon points="430,420 620,200 760,335 900,215 1200,420" fill="url(#mtn)" opacity=".75"/>
+<g fill="#070a14"><rect x="18" y="292" width="34" height="128"/><rect x="60" y="258" width="26" height="162"/><rect x="94" y="310" width="40" height="110"/><rect x="142" y="276" width="24" height="144"/><rect x="1052" y="282" width="30" height="138"/><rect x="1090" y="248" width="26" height="172"/><rect x="1124" y="304" width="38" height="116"/></g>
+<g fill="#ffd9a0" opacity=".9"><rect x="68" y="276" width="4" height="5"/><rect x="78" y="300" width="4" height="5"/><rect x="106" y="330" width="4" height="5"/><rect x="1098" y="270" width="4" height="5"/><rect x="1136" y="326" width="4" height="5"/><rect x="28" y="316" width="4" height="5"/></g>
+<rect x="0" y="404" width="1200" height="16" fill="#03040a"/>
+<g stroke="#ff2e2e" stroke-width="1" opacity=".45"><line x1="0" y1="404" x2="1200" y2="404"/></g>
 <g>
-<ellipse cx="600" cy="398" rx="72" ry="10" fill="#000" opacity=".55"/>
-<circle cx="600" cy="118" r="27" fill="#c98d64"/>
-<path d="M573 112 Q576 84 600 84 Q626 84 628 114 Q614 98 600 99 Q584 99 573 112Z" fill="#16100d"/>
-<path d="M584 136 Q600 150 616 136 L612 152 Q600 160 588 152Z" fill="#241611"/>
-<path d="M552 160 L600 146 L648 160 L660 270 L628 274 L624 205 L618 392 L594 392 L600 282 L606 392 L582 392 L576 205 L572 274 L540 270Z" fill="#0b0b10" stroke="#ff2e2e" stroke-width="1.4"/>
-<polygon points="582,152 600,196 618,152 606,148 600,162 594,148" fill="#16161d"/>
-<circle cx="600" cy="214" r="11" fill="none" stroke="#ff2e2e" stroke-width="2"><animate attributeName="r" values="9;13;9" dur="2s" repeatCount="indefinite"/></circle>
-<circle cx="600" cy="214" r="4" fill="#ff5040"><animate attributeName="opacity" values=".5;1;.5" dur="2s" repeatCount="indefinite"/></circle>
-<rect x="578" y="392" width="20" height="8" rx="3" fill="#050508"/><rect x="604" y="392" width="20" height="8" rx="3" fill="#050508"/>
+<ellipse cx="520" cy="402" rx="66" ry="8" fill="#000" opacity=".6"/>
+<circle cx="520" cy="132" r="24" fill="#b97f57"/>
+<path d="M496 128 Q498 104 520 104 Q544 104 545 130 Q534 114 520 115 Q505 115 496 128Z" fill="#100c0a"/>
+<path d="M505 149 Q520 161 535 149 L532 163 Q520 169 508 163Z" fill="#1d130e"/>
+<path d="M478 176 L520 164 L562 176 L570 282 L544 286 L540 222 L536 396 L516 396 L520 300 L524 396 L504 396 L500 222 L496 286 L470 282Z" fill="url(#suit)" stroke="#3a4258" stroke-width="1"/>
+<polygon points="504,168 520,208 536,168 526,164 520,178 514,164" fill="#10121a"/>
+<line x1="520" y1="208" x2="520" y2="286" stroke="#2c3247" stroke-width="1.4"/>
+<circle cx="520" cy="232" r="10" fill="none" stroke="#ff2e2e" stroke-width="2"><animate attributeName="r" values="8.5;11.5;8.5" dur="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="520" cy="232" r="3.6" fill="#ff6a55"><animate attributeName="opacity" values=".55;1;.55" dur="2.2s" repeatCount="indefinite"/></circle>
+<rect x="498" y="396" width="19" height="7" rx="3" fill="#030305"/><rect x="524" y="396" width="19" height="7" rx="3" fill="#030305"/>
 </g>
-<text x="600" y="58" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="58" font-weight="900" letter-spacing="8" fill="#ffffff">SOLOMON DAS</text>
-<text x="600" y="86" text-anchor="middle" font-family="Courier New, monospace" font-size="17" letter-spacing="6" fill="#ff5040">J.A.R.V.I.S. MODE · LEAD · AUTOMATE · DELIVER</text>
+<text x="520" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="10" fill="#ffffff">SOLOMON DAS</text>
+<text x="520" y="90" text-anchor="middle" font-family="Courier New, monospace" font-size="15" letter-spacing="5" fill="#ff5040">J.A.R.V.I.S. · LEAD · AUTOMATE · DELIVER</text>
+<g>
+<rect x="852" y="118" width="292" height="238" rx="16" fill="#0a0d18" fill-opacity=".88" stroke="#ff2e2e" stroke-opacity=".65"/>
+<text x="878" y="152" font-family="Courier New, monospace" font-size="15" letter-spacing="3" fill="#ff5040">▸ WORK DONE</text>
+<line x1="878" y1="166" x2="1118" y2="166" stroke="#2c3247"/>
+<g font-family="Arial, sans-serif" font-size="16" fill="#e8ecf6">
+<text x="878" y="196">🎯 98% SLA compliance</text>
+<text x="878" y="226">⏱️ Turnaround −20%</text>
+<text x="878" y="256">📈 Efficiency +30%</text>
+<text x="878" y="286">✅ Errors −25%</text>
+<text x="878" y="316">🤖 AI agents &amp; automation</text>
+</g>
+<text x="878" y="342" font-family="Arial, sans-serif" font-size="13" fill="#9aa6c2">Healthcare ops · Dashboards · Six Sigma</text>
+</g>
 </svg>
